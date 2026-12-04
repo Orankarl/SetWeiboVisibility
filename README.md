@@ -1,4 +1,9 @@
 # SetWeiboVisibility
+
+> [!NOTE]
+> 本项目已停止维护，原 `script.js` 仅适配旧版微博网页版，目前大概率已失效。
+> 如需在新版网页版微博批量设为“仅自己可见”，请参考社区贡献方案：[Issue #3](https://github.com/Orankarl/SetWeiboVisibility/issues/3)（社区方案未经作者实测，请自行评估并注意频率风控）。
+
 Set the visibility of your past posts one by one. Removal has not been test, but it deserves a try.
 
 批量设置微博可见范围，或删除微博。（删除微博未经测试，请谨慎使用）
